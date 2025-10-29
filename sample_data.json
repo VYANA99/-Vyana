@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Sample Phone",
+    "price": 9999,
+    "image": "assets/sample.png",
+    "description": "Demo phone"
+  },
+  {
+    "id": 2,
+    "title": "Sample Laptop",
+    "price": 49999,
+    "image": "assets/sample.png",
+    "description": "Demo laptop"
+  },
+  {
+    "id": 3,
+    "title": "Sample Headset",
+    "price": 2499,
+    "image": "assets/sample.png",
+    "description": "Demo headset"
+  }
+]

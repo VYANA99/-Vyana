@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>VYANA</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="light">
+  <header class="topbar">
+    <div class="topbar-row container">
+      <div class="left">
+        <button id="menuBtn" class="hamburger">☰</button>
+        <div class="brand"><img src="assets/logo.png" alt="VYANA" class="logo"/><span class="brand-text">Vyana</span></div>
+      </div>
+      <div class="right">
+        <a href="login.html" class="link">Sign In</a>
+        <a href="signup.html" class="link">Sign Up</a>
+        <a href="cart.html" class="icon">🛒</a>
+      </div>
+    </div>
+
+    <div class="search-row container">
+      <input id="mainSearch" placeholder="Search for products, brands and more..." />
+    </div>
+  </header>
+
+  <nav id="sidebar" class="sidebar">
+    <div class="sidebar-inner">
+      <a href="index.html">🏠 Home</a>
+      <a href="account.html">👤 My Account</a>
+      <a href="orders.html">📦 My Orders</a>
+      <a href="cart.html">🛒 Cart</a>
+      <a href="vendor.html">💼 Join Us (Vendor)</a>
+      <a href="blog.html">📝 Blog</a>
+      <a href="privacy.html">🔒 Privacy Policy</a>
+      <a href="vendor-policy.html">📜 Vendors Privacy Policy</a>
+      <a href="about.html">📞 About</a>
+      <a href="#" id="logoutLink">🚪 Logout</a>
+    </div>
+  </nav>
+
+  <main class="container main">
+    <section class="hero card">
+      <div class="hero-left">
+        <h1>Discover products you love — welcome to <span class="accent">Vyana</span></h1>
+        <p class="muted">A light & fresh marketplace demo. Replace <code>firebase.js</code> with your keys to enable live data.</p>
+        <div style="margin-top:16px">
+          <a href="vendor.html" class="btn">Join as Vendor</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <img src="assets/sample.png" alt="hero" class="hero-img"/>
+      </div>
+    </section>
+
+    <section id="products" class="section">
+      <h2>Featured Products</h2>
+      <div class="grid" id="productGrid">
+      </div>
+    </section>
+
+    <section id="categories" class="section">
+      <h2>Categories</h2>
+      <div class="cats">
+        <div class="cat">Fashion</div>
+        <div class="cat">Beauty</div>
+        <div class="cat">Electronics</div>
+        <div class="cat">Home</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© VYANA — Built for demo • Replace firebase.js with your keys</div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>window.demoProducts && window.renderProducts && renderProducts(window.demoProducts);</script>
+</body>
+</html>
